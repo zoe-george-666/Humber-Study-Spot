@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Study Spot">
+<title>Humber Study Spot · Welcome</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1F5FBF}a:hover{color:#174a96}
+</style>
+<style>html,body{margin:0;height:100%;background:#D9D9DE}
+#stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#frame{width:393px;height:852px;flex-shrink:0;transform-origin:center center;box-shadow:0 10px 40px rgba(0,0,0,.18);border-radius:44px;overflow:hidden;background:#fff}
+@media (max-width:500px){html,body{background:#fff}#frame{border-radius:0;box-shadow:none}}</style>
+</head>
+<body>
+<div id="stage"><div id="frame">
+<div style="width: 393px; height: 852px; box-sizing: border-box; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #1C1C1E; display: flex; flex-direction: column; padding: 62px 24px 34px">
+<div style="height: 200px; border-radius: 20px; background: #F2F2F4; border: 1.5px dashed #AEAEB2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; color: #4A4A50; font-size: 13px">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+<span>Illustration: campus with a pinned study spot</span>
+</div>
+<h1 style="margin: 32px 0 0; font-size: 30px; line-height: 36px; font-weight: 700; letter-spacing: -0.4px">Know where you'll study before you get to campus</h1>
+<p style="margin: 12px 0 0; font-size: 17px; line-height: 23px; color: #5E5E66">Humber Study Spot shows you study spaces on North campus that fit what you need.</p>
+<div style="display: flex; flex-direction: column; gap: 16px; margin-top: 28px">
+<div style="display: flex; gap: 14px; align-items: center; font-size: 16px; line-height: 21px">
+<div style="width: 40px; height: 40px; border-radius: 10px; background: #F2F2F4; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg></div>
+<span>Filter by what you need: alone, group, outlets, library</span>
+</div>
+<div style="display: flex; gap: 14px; align-items: center; font-size: 16px; line-height: 21px">
+<div style="width: 40px; height: 40px; border-radius: 10px; background: #F2F2F4; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></div>
+<span>Save your go-to spots for next time</span>
+</div>
+<div style="display: flex; gap: 14px; align-items: center; font-size: 16px; line-height: 21px">
+<div style="width: 40px; height: 40px; border-radius: 10px; background: #F2F2F4; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></div>
+<span>Get there with Campus Compass directions</span>
+</div>
+</div>
+<div style="flex-grow: 1"></div>
+<a href="Needs.html" style="display: flex; align-items: center; justify-content: center; height: 50px; border-radius: 14px; background: #1F5FBF; color: #FFFFFF; font-size: 17px; font-weight: 600; text-decoration: none">Get started</a>
+<p style="margin: 12px 0 0; text-align: center; font-size: 13px; color: #5E5E66">Humber North campus only</p>
+</div>
+</div></div>
+<script>
+function fit(){var f=document.getElementById('frame');var w=window.innerWidth,h=window.innerHeight;
+var phone=w<=500;var s=phone?Math.min(w/393,h/852):Math.min(1,(h-40)/852,(w-40)/393);
+f.style.transform='scale('+s+')';}
+window.addEventListener('resize',fit);fit();
+</script>
+</body>
+</html>
